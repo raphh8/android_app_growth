@@ -15,7 +15,7 @@ object api {
         retrofit.create(TasksWebService::class.java)
     }
 
-    private const val TOKEN = "bb91e29f51e7f482b0cbecb3afba188aa79e1160"
+    private const val TOKEN = ""
 
     private val retrofit by lazy {
         // client HTTP
